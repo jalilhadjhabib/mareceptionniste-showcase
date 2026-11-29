@@ -15,6 +15,8 @@ MaRéceptionniste helps plumbers in Quebec capture service requests while they a
 
 Next.js, React and TypeScript power the web application and dashboard. Server-side application code receives call and chat events, records requests via Prisma and connects the intake workflow to appointment scheduling. The dashboard gives staff a view of the resulting requests and conversations.
 
+Twilio Voice handles incoming calls. A WebSocket bridge connects Twilio Media Streams to the OpenAI Realtime API so the receptionist can listen and reply in real time.
+
 ## My role
 
 I develop the SaaS across the customer-facing intake, business dashboard, AI and calendar integrations, and deployment.
