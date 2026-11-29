@@ -24,3 +24,9 @@ I develop the SaaS across the customer-facing intake, business dashboard, AI and
 ## Demo
 
 The public product page includes a sample service request, a dashboard illustration and an interactive chat.
+
+## Screenshots
+
+<img src="assets/showcase/desktop.jpg" alt="Public desktop demo with a sample business dashboard" width="720">
+
+<img src="assets/showcase/mobile.jpg" alt="Public demo at a mobile width" width="250">
