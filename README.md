@@ -34,10 +34,8 @@ The public product page includes a sample service request, a dashboard illustrat
 
 ### Business dashboard
 <p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with requests, confirmed appointments and plan usage"></p>
-<p align="center">
-  <img src="assets/screens/detail-desktop.webp" width="49%" alt="Service request detail with the customer conversation and appointment">
-  <img src="assets/screens/calendar-desktop.webp" width="49%" alt="Appointment calendar">
-</p>
+<p align="center"><img src="assets/screens/detail-desktop.webp" width="88%" alt="Service request detail with the customer conversation and appointment"></p>
+<p align="center"><img src="assets/screens/calendar-desktop.webp" width="88%" alt="Appointment calendar"></p>
 
 ### On mobile
 <p align="center">
