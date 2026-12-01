@@ -30,21 +30,21 @@ The public product page includes a sample service request, a dashboard illustrat
 <sub>Captured from a local run with fictional demo data (invented business, clients and amounts). The product interface is in French for the Quebec market.</sub>
 
 ### Landing
-<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="MaRéceptionniste landing page on desktop"></p>
+<p align="center"><img src="assets/screens/mr-landing-desktop.webp" width="88%" alt="MaRéceptionniste landing page on desktop"></p>
 
 ### Business dashboard
-<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with requests, confirmed appointments and plan usage"></p>
-<p align="center"><img src="assets/screens/detail-desktop.webp" width="88%" alt="Service request detail with the customer conversation and appointment"></p>
-<p align="center"><img src="assets/screens/calendar-desktop.webp" width="88%" alt="Appointment calendar"></p>
+<p align="center"><img src="assets/screens/mr-dashboard-desktop.webp" width="88%" alt="Dashboard with requests, confirmed appointments and plan usage"></p>
+<p align="center"><img src="assets/screens/mr-detail-desktop.webp" width="88%" alt="Service request detail with the customer conversation and appointment"></p>
+<p align="center"><img src="assets/screens/mr-calendar-desktop.webp" width="88%" alt="Appointment calendar"></p>
 
 ### On mobile
 <p align="center">
-  <img src="assets/screens/landing-mobile.webp" width="30%" alt="Landing page on mobile">
-  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
-  <img src="assets/screens/detail-mobile.webp" width="30%" alt="Request detail on mobile">
+  <img src="assets/screens/mr-landing-mobile.webp" width="30%" alt="Landing page on mobile">
+  <img src="assets/screens/mr-dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
+  <img src="assets/screens/mr-detail-mobile.webp" width="30%" alt="Request detail on mobile">
 </p>
 <p align="center">
-  <img src="assets/screens/calendar-mobile.webp" width="30%" alt="Calendar on mobile">
-  <img src="assets/screens/analytics-mobile.webp" width="30%" alt="Analytics on mobile">
-  <img src="assets/screens/notif-mobile.webp" width="30%" alt="Notifications on mobile">
+  <img src="assets/screens/mr-calendar-mobile.webp" width="30%" alt="Calendar on mobile">
+  <img src="assets/screens/mr-analytics-mobile.webp" width="30%" alt="Analytics on mobile">
+  <img src="assets/screens/mr-notif-mobile.webp" width="30%" alt="Notifications on mobile">
 </p>
