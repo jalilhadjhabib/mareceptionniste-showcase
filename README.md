@@ -27,6 +27,26 @@ The public product page includes a sample service request, a dashboard illustrat
 
 ## Screenshots
 
-<img src="assets/showcase/desktop.jpg" alt="Public desktop demo with a sample business dashboard" width="720">
+<sub>Captured from a local run with fictional demo data (invented business, clients and amounts). The product interface is in French for the Quebec market.</sub>
 
-<img src="assets/showcase/mobile.jpg" alt="Public demo at a mobile width" width="250">
+### Landing
+<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="MaRéceptionniste landing page on desktop"></p>
+
+### Business dashboard
+<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with requests, confirmed appointments and plan usage"></p>
+<p align="center">
+  <img src="assets/screens/detail-desktop.webp" width="49%" alt="Service request detail with the customer conversation and appointment">
+  <img src="assets/screens/calendar-desktop.webp" width="49%" alt="Appointment calendar">
+</p>
+
+### On mobile
+<p align="center">
+  <img src="assets/screens/landing-mobile.webp" width="30%" alt="Landing page on mobile">
+  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
+  <img src="assets/screens/detail-mobile.webp" width="30%" alt="Request detail on mobile">
+</p>
+<p align="center">
+  <img src="assets/screens/calendar-mobile.webp" width="30%" alt="Calendar on mobile">
+  <img src="assets/screens/analytics-mobile.webp" width="30%" alt="Analytics on mobile">
+  <img src="assets/screens/notif-mobile.webp" width="30%" alt="Notifications on mobile">
+</p>
