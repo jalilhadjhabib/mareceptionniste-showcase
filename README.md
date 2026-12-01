@@ -45,6 +45,6 @@ The public product page includes a sample service request, a dashboard illustrat
 </p>
 <p align="center">
   <img src="assets/screens/mr-calendar-mobile.webp" width="30%" alt="Calendar on mobile">
-  <img src="assets/screens/mr-analytics-mobile.webp" width="30%" alt="Analytics on mobile">
+  <img src="assets/screens/mr-analytics-mobile-v2.webp" width="30%" alt="Analytics on mobile">
   <img src="assets/screens/mr-notif-mobile.webp" width="30%" alt="Notifications on mobile">
 </p>
