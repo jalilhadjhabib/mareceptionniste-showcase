@@ -31,7 +31,7 @@ The public product page plays a sample call and gives a demo phone number that t
 <sub>Captured from a local run with fictional demo data (invented business, clients and amounts). The product interface is in French for the Quebec market.</sub>
 
 ### Landing
-<p align="center"><img src="assets/screens/mr-landing-desktop-v3.webp" width="88%" alt="MaRéceptionniste landing page on desktop"></p>
+<p align="center"><img src="assets/screens/mr-landing-desktop-v4.webp" width="88%" alt="MaRéceptionniste landing page on desktop"></p>
 
 ### Customer area
 <p align="center"><img src="assets/screens/mr-inbox-desktop-v3.webp" width="88%" alt="Requests taken by the receptionist, with calls this month and remaining minutes"></p>
@@ -40,7 +40,7 @@ The public product page plays a sample call and gives a demo phone number that t
 
 ### On mobile
 <p align="center">
-  <img src="assets/screens/mr-landing-mobile-v3.webp" width="30%" alt="Landing page on mobile">
+  <img src="assets/screens/mr-landing-mobile-v4.webp" width="30%" alt="Landing page on mobile">
   <img src="assets/screens/mr-inbox-mobile-v3.webp" width="30%" alt="Requests on mobile">
   <img src="assets/screens/mr-detail-mobile-v3.webp" width="30%" alt="Request detail on mobile">
 </p>
